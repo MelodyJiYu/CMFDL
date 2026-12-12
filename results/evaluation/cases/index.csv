@@ -1,0 +1,6 @@
+filename,category,split,truth,archived_pred,archived_sift_called,local_pred,local_route,orb_score,diagnostic,local_inliers,local_ratio,fused_inliers,fused_ratio,orb_positive,sift_positive
+CRW_4901_JFRtamp1.jpg,Early exit · TP,test,1,1,0,1,orb_early,0.7341460129310344,orb,22,0.3793103448275862,,,1,
+DSCN41tamp1.jpg,SIFT fallback · TP,test,1,1,1,1,sift_fallback,0.4386371527777778,sift,23,0.6764705882352942,21,0.5833333333333334,0,1
+CRW_4829_scale.jpg,False alarm · FP,validation,0,1,1,1,sift_fallback,0.36807291666666664,sift,13,0.3170731707317073,17,0.3469387755102041,0,1
+CRW_4901_JFRtamp132.jpg,Missed forgery · FN,test,1,0,1,0,sift_fallback,0.5505670426065163,sift,7,0.2413793103448276,16,0.25,0,0
+CRW_4901_JFRtamp27.jpg,Missed forgery · FN,test,1,0,1,0,sift_fallback,0.47670185810810817,sift,9,0.28125,13,0.22807017543859648,0,0

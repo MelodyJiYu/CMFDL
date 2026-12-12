@@ -1,0 +1,12 @@
+{
+  "scope": "validation smoke only",
+  "limit_per_class": 2,
+  "opencv": "4.13.0",
+  "numpy": "2.2.6",
+  "threads": 10,
+  "rng_seed": 42,
+  "tolerance_px": 3.0,
+  "min_inliers": 8,
+  "min_ratio": 0.3,
+  "reproj_threshold_px": 3.0
+}

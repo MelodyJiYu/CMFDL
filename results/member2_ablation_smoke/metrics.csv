@@ -1,0 +1,7 @@
+method,tp,fp,fn,tn,accuracy,precision,recall,f1,mean_runtime_s,sift_invocations,sift_invocation_rate
+adaptive,2,0,0,2,1.0,1.0,1.0,1.0,0.09710335425188532,4,1.0
+no_early_exit,2,0,0,2,1.0,1.0,1.0,1.0,0.09971285400388297,4,1.0
+no_confidence_gate,2,0,0,2,1.0,1.0,1.0,1.0,0.09313959350402001,4,1.0
+no_unique_support,2,0,0,2,1.0,1.0,1.0,1.0,0.09549305199470837,4,1.0
+relaxed_fusion_ratio,2,0,0,2,1.0,1.0,1.0,1.0,0.0955294684972614,4,1.0
+or_fallback,2,0,0,2,1.0,1.0,1.0,1.0,0.09510137500183191,4,1.0

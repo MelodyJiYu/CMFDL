@@ -1,0 +1,77 @@
+{
+  "scope": "validation smoke only",
+  "n_images": 4,
+  "python": "3.10.22",
+  "platform": "macOS-26.0.1-arm64-arm-64bit",
+  "opencv": "4.13.0",
+  "numpy": "2.2.6",
+  "opencv_threads": 10,
+  "rng_seed": 42,
+  "selection_rule": "Recall >= SIFT; max F1; min SIFT invocation; max precision",
+  "selected_config": {
+    "early_threshold": null,
+    "fallback": "or",
+    "min_unique_support": 0,
+    "fusion_ratio": 0.3
+  },
+  "calibration_replay_mismatches": 0,
+  "sift_invocations": 4,
+  "sift_invocation_rate": 1.0,
+  "methods": {
+    "sift": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "mean_runtime_s": 0.059613895253278315
+    },
+    "orb": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "tn": 2,
+      "accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mean_runtime_s": 0.034213405997434165
+    },
+    "simple_or": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "mean_runtime_s": 0.0983005102534662
+    },
+    "match_fusion": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "mean_runtime_s": 0.0951800414986792
+    },
+    "adaptive": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "mean_runtime_s": 0.09491614600847242
+    }
+  }
+}

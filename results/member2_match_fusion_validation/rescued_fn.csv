@@ -1,0 +1,4 @@
+filename,group_id,true_label,sift,orb,simple_or,simple_and,match_fusion,sift_candidates,orb_candidates,sift_inliers,orb_inliers,fused_candidates,fused_inliers,fused_inlier_ratio,duplicates_removed,shared_pairs,runtime_s
+CRW_4853tamp133.jpg,CRW_4853,1,0,0,0,0,1,17,10,7,2,25,9,0.36,2,0,0.09473087501828559
+CRW_4853tamp27.jpg,CRW_4853,1,0,0,0,0,1,21,8,5,2,27,10,0.37037037037037035,2,0,0.0954349999956321
+CRW_4853tamp37.jpg,CRW_4853,1,0,0,0,0,1,25,10,7,2,33,14,0.42424242424242425,2,0,0.09472975000971928

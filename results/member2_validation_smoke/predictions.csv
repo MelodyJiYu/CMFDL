@@ -1,0 +1,5 @@
+filename,group_id,true_label,method,predicted_label,keypoints,good_matches,inliers,inlier_ratio,runtime_s
+CRW_4809_scale.jpg,CRW_4809,0,sift,0,2001,83,11,0.13253012048192772,0.15979000000515953
+CRW_4809_scale.jpg,CRW_4809,0,orb,0,2000,47,9,0.19148936170212766,0.11176137501024641
+CRW_4810_scale.jpg,CRW_4810,0,sift,0,2000,47,9,0.19148936170212766,0.12013329099863768
+CRW_4810_scale.jpg,CRW_4810,0,orb,0,2000,24,6,0.25,0.04823666700394824

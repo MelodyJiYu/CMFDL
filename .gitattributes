@@ -1,0 +1,4 @@
+# Keep archived file bytes identical on all platforms for SHA-256 checks.
+*.py -text
+*.csv -text
+*.json -text

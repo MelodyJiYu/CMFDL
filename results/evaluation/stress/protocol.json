@@ -1,0 +1,131 @@
+{
+  "seed": 20261211,
+  "validation_sources": [
+    {
+      "filename": "DSC_1571_scale.jpg",
+      "group_id": "DSC_1571",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "CRW_4848_scale.jpg",
+      "group_id": "CRW_4848",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "CRW_4838_scale.jpg",
+      "group_id": "CRW_4838",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "DSCN2322_scale.jpg",
+      "group_id": "DSCN2322",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "sony_65_scale.jpg",
+      "group_id": "sony_65",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "DSC_0812_scale.jpg",
+      "group_id": "DSC_0812",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "DSC_1535_scale.jpg",
+      "group_id": "DSC_1535",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "CRW_4841_scale.jpg",
+      "group_id": "CRW_4841",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "DSCF2_scale.jpg",
+      "group_id": "DSCF2",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "DSC_1546_scale.jpg",
+      "group_id": "DSC_1546",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "DSCF2059_scale.jpg",
+      "group_id": "DSCF2059",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "sony_72_scale.jpg",
+      "group_id": "sony_72",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "P1000213_scale.jpg",
+      "group_id": "P1000213",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "DSCN43_scale.jpg",
+      "group_id": "DSCN43",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "DSCN46_scale.jpg",
+      "group_id": "DSCN46",
+      "true_label": "0",
+      "split": "validation"
+    },
+    {
+      "filename": "DSC_1568_scale.jpg",
+      "group_id": "DSC_1568",
+      "true_label": "0",
+      "split": "validation"
+    }
+  ],
+  "levels": {
+    "rotation": [
+      0,
+      15,
+      30
+    ],
+    "scale": [
+      0.75,
+      1.0,
+      1.25
+    ],
+    "jpeg": [
+      95,
+      75,
+      50
+    ]
+  },
+  "config": {
+    "early_threshold": 0.55,
+    "fallback": "guarded_fusion",
+    "min_unique_support": 1,
+    "fusion_ratio": 0.4
+  },
+  "threads": 10,
+  "platform": "macOS-15.7.2-arm64-arm-64bit",
+  "opencv": "4.13.0",
+  "numpy": "2.4.2",
+  "python": "3.12.4",
+  "timing": "C only: warmed, independently executed methods in rotating order; one pass; excludes I/O and synthesis.",
+  "control": "Same unmodified authentic control within each geometry condition. Both classes re-encoded for JPEG. Shared controls and identity conditions are repeated measures."
+}

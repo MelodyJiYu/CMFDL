@@ -1,0 +1,5 @@
+filename,group_id,true_label,sift,orb,simple_or,simple_and,match_fusion,sift_candidates,orb_candidates,sift_inliers,orb_inliers,fused_candidates,fused_inliers,fused_inlier_ratio,duplicates_removed,shared_pairs,runtime_s
+CRW_4822_scale.jpg,CRW_4822,0,0,0,0,0,1,23,5,5,2,24,9,0.375,4,1,0.10048962497967295
+CRW_4825_scale.jpg,CRW_4825,0,0,0,0,0,1,14,8,4,2,22,8,0.36363636363636365,0,0,0.09312525001587346
+CRW_4839_scale.jpg,CRW_4839,0,0,0,0,0,1,13,12,5,4,21,8,0.38095238095238093,4,1,0.0917772920220159
+DSC_1549_scale.jpg,DSC_1549,0,0,0,0,0,1,7,13,3,5,17,8,0.47058823529411764,3,1,0.05483804098912515

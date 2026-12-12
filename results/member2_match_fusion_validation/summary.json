@@ -1,0 +1,75 @@
+{
+  "scope": "validation",
+  "n_images": 157,
+  "python": "3.10.22",
+  "platform": "macOS-26.0.1-arm64-arm-64bit",
+  "opencv": "4.13.0",
+  "numpy": "2.2.6",
+  "opencv_threads": 10,
+  "rng_seed": 42,
+  "config": {
+    "tolerance_px": 3.0,
+    "min_inliers": 8,
+    "min_ratio": 0.3,
+    "reproj_threshold_px": 3.0
+  },
+  "methods": {
+    "sift": {
+      "tp": 66,
+      "fp": 4,
+      "fn": 14,
+      "tn": 73,
+      "accuracy": 0.8853503184713376,
+      "precision": 0.9428571428571428,
+      "recall": 0.825,
+      "f1": 0.88
+    },
+    "orb": {
+      "tp": 55,
+      "fp": 1,
+      "fn": 25,
+      "tn": 76,
+      "accuracy": 0.8343949044585988,
+      "precision": 0.9821428571428571,
+      "recall": 0.6875,
+      "f1": 0.8088235294117647
+    },
+    "simple_or": {
+      "tp": 66,
+      "fp": 4,
+      "fn": 14,
+      "tn": 73,
+      "accuracy": 0.8853503184713376,
+      "precision": 0.9428571428571428,
+      "recall": 0.825,
+      "f1": 0.88
+    },
+    "simple_and": {
+      "tp": 55,
+      "fp": 1,
+      "fn": 25,
+      "tn": 76,
+      "accuracy": 0.8343949044585988,
+      "precision": 0.9821428571428571,
+      "recall": 0.6875,
+      "f1": 0.8088235294117647
+    },
+    "match_fusion": {
+      "tp": 69,
+      "fp": 7,
+      "fn": 11,
+      "tn": 70,
+      "accuracy": 0.8853503184713376,
+      "precision": 0.9078947368421053,
+      "recall": 0.8625,
+      "f1": 0.8846153846153846,
+      "mean_runtime_s": 0.09083753052963964
+    }
+  },
+  "changes_vs_simple_or": {
+    "rescued_fn": 3,
+    "new_fn": 0,
+    "new_fp": 4,
+    "removed_fp": 1
+  }
+}

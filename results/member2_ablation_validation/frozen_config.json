@@ -1,0 +1,27 @@
+{
+  "config": {
+    "early_threshold": 0.55,
+    "fallback": "guarded_fusion",
+    "min_unique_support": 1,
+    "fusion_ratio": 0.4
+  },
+  "environment": {
+    "python": "3.10.22",
+    "platform": "macOS-26.0.1-arm64-arm-64bit",
+    "opencv": "4.13.0",
+    "numpy": "2.2.6",
+    "opencv_threads": 10,
+    "rng_seed": 42
+  },
+  "sha256": {
+    "baseline.py": "9a2fb6b45cde0a91ee8152397b632436a61619be1cccd8703d2d38a6ca98bc70",
+    "adaptive_fusion.py": "1173b358cd6d05c796e79b9a1af797de94dfd4249410e61c84008e466f90d272",
+    "adaptive_policy.py": "388ff602af14d207f0889750131ba2cf8ac77dbca67fa40d8974bcf00b73ccb7",
+    "evaluate_match_fusion.py": "41cfd7bc0ee923bad8789b570e77c698489df4eee9eadf124d4fee7e42cd50f9",
+    "member2_finalize.py": "e824b7b7ce04b80326082a81564590a3915a754f7232a27fa781e09c1fc1f59d",
+    "results/micc_split.csv": "fa23115bdb2daff7cbc2d0eca2bd212ff2304b672e0c58274012860ef1509225"
+  },
+  "validation_replay_mismatches": 0,
+  "validation_summary_sha256": "29eb760bbc50f4523e8bad78b562006d9f85001966a61a52be04582a4ba48d9c",
+  "validation_predictions_sha256": "f7d7e46cd68cc04c7aa3f02c64f71f7daa85583b9e12a1b8454980ae2453c402"
+}
